@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "362053678823",
+    "project_id": "ares-3f772",
+    "storage_bucket": "ares-3f772.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:362053678823:android:a235a4a80a2d4f69275442",
+        "android_client_info": {
+          "package_name": "com.ares.assistant"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPPXTiYYCkUAIyaCCJMWdb-OR5ZoqJoDc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
